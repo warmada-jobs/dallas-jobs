@@ -1,10 +1,10 @@
 # Dallas Jobs
 
-Open roles in Dallas: 46 roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-11-27.
+Open roles in Dallas: 45 roles at 28 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-11-28.
 
-All 46 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
+All 45 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
 
-**By role:** Software Engineering (5) · Hardware Engineering (1) · Design (1) · Marketing (1) · Sales (8) · Customer Success (2) · Operations (5) · Finance (4) · HR & Recruiting (2) · Legal & Compliance (1) · Other (16)
+**By role:** Software Engineering (5) · Hardware Engineering (1) · Marketing (1) · Sales (8) · Customer Success (2) · Operations (5) · Finance (4) · HR & Recruiting (2) · Legal & Compliance (1) · Other (16)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Dallas. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -25,12 +25,6 @@ A bad listing? Email hello@warmada.com with the link.
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=dallas) | Senior Electrical Engineer | Dallas, Texas, United States | Nov 20 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5490824008) · [Find the hiring manager](https://warmada.com/job/dlr-group-senior-electrical-engineer-e7cb0dfe-4ef0-42fc-a0b9-cd33a6b0ddaa?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-
-## Design (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| Homebound | Interior Designer | Dallas, TX | Nov 13 | [Apply](https://jobs.ashbyhq.com/Homebound/11f655b3-e46b-4efb-896f-00689e8291ac) · [Find the hiring manager](https://warmada.com/job/homebound-interior-designer-82393b6d-0ffe-4cc6-84d7-6aba38f49e87?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
 ## Marketing (1)
 
