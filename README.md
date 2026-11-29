@@ -1,10 +1,10 @@
 # Dallas Jobs
 
-Open roles in Dallas: 45 roles at 28 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-11-28.
+Open roles in Dallas: 46 roles at 29 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-11-29.
 
-All 45 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
+All 46 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
 
-**By role:** Software Engineering (5) · Hardware Engineering (1) · Marketing (1) · Sales (8) · Customer Success (2) · Operations (5) · Finance (4) · HR & Recruiting (2) · Legal & Compliance (1) · Other (16)
+**By role:** Software Engineering (5) · Hardware Engineering (1) · Design (1) · Marketing (1) · Sales (8) · Customer Success (2) · Operations (5) · Finance (4) · HR & Recruiting (2) · Legal & Compliance (1) · Other (16)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Dallas. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -25,6 +25,12 @@ A bad listing? Email hello@warmada.com with the link.
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=dallas) | Senior Electrical Engineer | Dallas, Texas, United States | Nov 20 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5490824008) · [Find the hiring manager](https://warmada.com/job/dlr-group-senior-electrical-engineer-e7cb0dfe-4ef0-42fc-a0b9-cd33a6b0ddaa?utm_source=github&utm_medium=list&utm_campaign=dallas) |
+
+## Design (1)
+
+| Company | Role | Location | Posted | Links |
+| --- | --- | --- | --- | --- |
+| [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=dallas) | Interior Designer - Entry Level | Dallas, TX | Nov 28 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) · [Find the hiring manager](https://warmada.com/job/cannondesign-interior-designer-entry-level-bd21672c-7fd1-4b0d-8b57-0178d8bfcc3f?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
 ## Marketing (1)
 
@@ -88,6 +94,7 @@ A bad listing? Email hello@warmada.com with the link.
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| Inshur | Licensing Coordinator | Dallas | Nov 26 | [Apply](https://jobs.ashbyhq.com/inshur/342d1da1-b4e5-450c-9d78-47c112c829d3) · [Find the hiring manager](https://warmada.com/job/inshur-licensing-coordinator-ebea4477-5ed5-4744-b9a9-0935b044020f?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=dallas) | Planning Leader, Cultural + Performing Arts | Austin, Texas, United States; Dallas, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; New York, New York, United States; Orlando, Florida, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5494757008) · [Find the hiring manager](https://warmada.com/job/dlr-group-planning-leader-cultural-performing-arts-01fc41ee-3bf3-4b3d-84f4-07db160f9718?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=dallas) | Carpenter | Dallas, TX | Nov 25 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8417547) · [Find the hiring manager](https://warmada.com/job/equipmentshare-carpenter-13e3ff71-2f26-462e-a574-967c843a70cb?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=dallas) | Parts Assistant | Dallas, TX | Nov 25 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8415335) · [Find the hiring manager](https://warmada.com/job/equipmentshare-parts-assistant-0b3de373-e147-4716-9448-e8914f044642?utm_source=github&utm_medium=list&utm_campaign=dallas) |
@@ -99,7 +106,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=dallas) | Chart Retrieval Specialist - Dallas TX | Hybrid - Dallas | Nov 23 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5486687008) · [Find the hiring manager](https://warmada.com/job/datavant-chart-retrieval-specialist-dallas-tx-d8383cdf-6bed-4210-9a7f-71ba754724d6?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Natera](https://warmada.com/companies/natera?utm_source=github&utm_medium=list&utm_campaign=dallas) | Clinical Field Specialist | Dallas, TX | Nov 20 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6264740004) · [Find the hiring manager](https://warmada.com/job/natera-clinical-field-specialist-951035f8-4b1f-44e5-948b-d57e37ec2edc?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Figure](https://warmada.com/companies/figure?utm_source=github&utm_medium=list&utm_campaign=dallas) | Team Manager | Dallas, TX | Nov 20 | [Apply](https://job-boards.greenhouse.io/figure/jobs/8951011002) · [Find the hiring manager](https://warmada.com/job/figure-team-manager-59b020a4-da14-4627-be67-47df1c74cfbe?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-| Inshur | Licensing Coordinator | Dallas | Nov 20 | [Apply](https://jobs.ashbyhq.com/inshur/342d1da1-b4e5-450c-9d78-47c112c829d3) · [Find the hiring manager](https://warmada.com/job/inshur-licensing-coordinator-ebea4477-5ed5-4744-b9a9-0935b044020f?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [BDA](https://warmada.com/companies/bda?utm_source=github&utm_medium=list&utm_campaign=dallas) | Client Service Coordinator | Dallas, Texas, United States | Nov 20 | [Apply](https://job-boards.greenhouse.io/bdainc/jobs/5302793007) · [Find the hiring manager](https://warmada.com/job/bda-client-service-coordinator-2ba8e05d-e400-4858-9826-0fd140688bad?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Oscar Health](https://warmada.com/companies/oscar-health?utm_source=github&utm_medium=list&utm_campaign=dallas) | Senior Manager, Network Optimization | Dallas, Texas, United States | Nov 17 | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8397485) · [Find the hiring manager](https://warmada.com/job/oscar-health-senior-manager-network-optimization-1ea5a65d-da73-450b-ab8b-6a9c85a928cc?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=dallas) | Traveling Technician - Site Solutions | Dallas, TX (NE) | Nov 17 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8386757) · [Find the hiring manager](https://warmada.com/job/equipmentshare-traveling-technician-site-solutions-87e4c572-2d36-423c-b543-c314ce68b18d?utm_source=github&utm_medium=list&utm_campaign=dallas) |
