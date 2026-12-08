@@ -1,26 +1,21 @@
 # Dallas Jobs
 
-Open roles in Dallas: 52 roles at 27 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-12-07.
+Open roles in Dallas: 51 roles at 30 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-12-08.
 
-All 52 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
+All 51 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
 
-**By role:** Software Engineering (1) · Data (1) · Design (2) · Sales (2) · Customer Success (3) · Operations (3) · Finance (2) · HR & Recruiting (1) · Legal & Compliance (3) · Other (34)
+**By role:** Software Engineering (2) · Design (2) · Sales (3) · Customer Success (2) · Operations (3) · Finance (2) · HR & Recruiting (1) · Legal & Compliance (3) · Other (33)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Dallas. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (1)
+## Software Engineering (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Databricks](https://warmada.com/companies/databricks?utm_source=github&utm_medium=list&utm_campaign=dallas) | Senior Forward Deployed Engineer (Retail) | Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin | Dec 7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002) · [Find the hiring manager](https://warmada.com/job/databricks-senior-forward-deployed-engineer-retail-48611ea4-567f-40ad-8999-a61ebc6269ab?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [EOS](https://warmada.com/companies/eos?utm_source=github&utm_medium=list&utm_campaign=dallas) | UC Presales Engineer | Dallas, Texas, United States | Dec 4 | [Apply](https://eosits.com/company/careers/?gh_jid=8962816002) · [Find the hiring manager](https://warmada.com/job/eos-uc-presales-engineer-f8cb12cc-9432-410b-b463-98cfc27ca789?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-
-## Data (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [CoreWeave](https://warmada.com/companies/coreweave?utm_source=github&utm_medium=list&utm_campaign=dallas) | Analytics Engineer | Dallas, TX | Dec 1 | [Apply](https://coreweave.com/careers/job?4733047006&board=coreweave&gh_jid=4733047006) · [Find the hiring manager](https://warmada.com/job/coreweave-analytics-engineer-597f5c95-253d-411e-920c-c5e01001a3d6?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
 ## Design (2)
 
@@ -29,20 +24,20 @@ A bad listing? Email hello@warmada.com with the link.
 | [Homebound](https://warmada.com/companies/homebound?utm_source=github&utm_medium=list&utm_campaign=dallas) | Interior Designer | Dallas, TX | Dec 2 | [Apply](https://jobs.ashbyhq.com/Homebound/d9f7596b-ac9d-4817-8119-6438ed6ea17a) · [Find the hiring manager](https://warmada.com/job/homebound-interior-designer-ec7b2b02-8711-444e-869f-4fcc7ad8d620?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=dallas) | Interior Designer - Entry Level | Dallas, TX | Nov 28 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) · [Find the hiring manager](https://warmada.com/job/cannondesign-interior-designer-entry-level-bd21672c-7fd1-4b0d-8b57-0178d8bfcc3f?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
-## Sales (2)
+## Sales (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [IXL Learning](https://warmada.com/companies/ixl-learning?utm_source=github&utm_medium=list&utm_campaign=dallas) | Curriculum Sales Consultant, Dallas | Dallas, TX | Dec 7 | [Apply](https://www.ixl.com/company/jobs?gh_jid=8974717002) · [Find the hiring manager](https://warmada.com/job/ixl-learning-curriculum-sales-consultant-dallas-2db526ce-422e-4947-bb3a-eca0a9d5329c?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=dallas) | Part Time Leasing &amp; Sales Consultant-3700M | Dallas, TX | Dec 3 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4532367009) · [Find the hiring manager](https://warmada.com/job/cortland-part-time-leasing-and-sales-consultant-3700m-d71d7096-602e-48eb-a9a2-c66d0ddffda1?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Verkada](https://warmada.com/companies/verkada?utm_source=github&utm_medium=list&utm_campaign=dallas) | Enterprise Account Executive (Dallas/Austin - Higher Education) | Dallas, TX United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5309874007) · [Find the hiring manager](https://warmada.com/job/verkada-enterprise-account-executive-dallas-austin-higher-education-f55927d2-32e9-4daa-a280-ae88d695205f?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
-## Customer Success (3)
+## Customer Success (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [WithCoverage](https://warmada.com/companies/withcoverage?utm_source=github&utm_medium=list&utm_campaign=dallas) | Claims Support Specialist - Dallas | Dallas, TX | Dec 2 | [Apply](https://job-boards.greenhouse.io/withcoverage/jobs/4530306009) · [Find the hiring manager](https://warmada.com/job/withcoverage-claims-support-specialist-dallas-d69d5439-998f-4339-9a3b-9561d8a82b02?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Jerry.ai](https://warmada.com/companies/jerry-ai?utm_source=github&utm_medium=list&utm_campaign=dallas) | Customer Experience Advocate (Remote, Insurance Tech Startup) | Dallas, Texas | Dec 1 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/36a0c8dd-fcad-451b-b5d8-75919658d4fe) · [Find the hiring manager](https://warmada.com/job/jerry-ai-customer-experience-advocate-remote-insurance-tech-startup-09062d3c-898b-4453-a53d-4eb557a9d8e2?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-| [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=dallas) | Technical Support Specialist | US \| Texas \| Dallas | Nov 24 | [Apply](https://jobs.ashbyhq.com/opengov/78ca35d7-1a0b-46aa-8a33-599270c98f51) · [Find the hiring manager](https://warmada.com/job/opengov-technical-support-specialist-d1c65a13-30e4-49c2-9fcd-bb6faef14e58?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
 ## Operations (3)
 
@@ -73,10 +68,12 @@ A bad listing? Email hello@warmada.com with the link.
 | Nextdoor | Contracts Manager | Dallas, TX | Dec 1 | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8407672) · [Find the hiring manager](https://warmada.com/job/nextdoor-contracts-manager-37f03c7e-5329-44e5-84c7-9aeb3950f261?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Lyft](https://warmada.com/companies/lyft?utm_source=github&utm_medium=list&utm_campaign=dallas) | Counsel, Corporate M&amp;A | Dallas, TX; Houston, TX | Dec 1 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8966035002?gh_jid=8966035002) · [Find the hiring manager](https://warmada.com/job/lyft-counsel-corporate-m-and-a-e8b5ae6c-5fcd-4597-96a2-26296baff1e5?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
-## Other (34)
+## Other (33)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Anthropic](https://warmada.com/companies/anthropic?utm_source=github&utm_medium=list&utm_campaign=dallas) | Area Lead, Data Center Security - (Texas East) | Dallas, TX | Dec 7 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5499504008) · [Find the hiring manager](https://warmada.com/job/anthropic-area-lead-data-center-security-texas-east-29f69181-6767-4133-8ce6-2c3eb82ad297?utm_source=github&utm_medium=list&utm_campaign=dallas) |
+| [Mullins Mechanical](https://warmada.com/companies/mullins-mechanical?utm_source=github&utm_medium=list&utm_campaign=dallas) | Office Manager - Dallas, Texas | Dallas, TX | Dec 7 | [Apply](https://mullins-mechanical.com/careers/?gh_jid=5503857008) · [Find the hiring manager](https://warmada.com/job/mullins-mechanical-office-manager-dallas-texas-f8e2f584-0c1f-4b92-b7b9-ffb0b6b64914?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Hadrian Automation](https://warmada.com/companies/hadrian-automation?utm_source=github&utm_medium=list&utm_campaign=dallas) | Maintenance Engineer | Dallas, TX | Dec 4 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/e2a2d04c-429d-4a8c-9e37-13101299c3a7) · [Find the hiring manager](https://warmada.com/job/hadrian-automation-maintenance-engineer-595d7d6a-1824-4b08-8d8f-18815f65ad2a?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | Hammes | Property Manager | Dallas | Dec 4 | [Apply](https://jobs.ashbyhq.com/hammes/7a68fc8f-9dc2-4d28-8b13-48bfd6d8e99a) · [Find the hiring manager](https://warmada.com/job/hammes-property-manager-4d88e923-1778-4d8a-aff2-ca955e432906?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Cato Networks](https://warmada.com/companies/cato-networks?utm_source=github&utm_medium=list&utm_campaign=dallas) | National Partners Channel SE | Dallas, Texas, United States | Dec 4 | [Apply](https://www.catonetworks.com/careers/careers-post/5059485101?gh_jid=5059485101) · [Find the hiring manager](https://warmada.com/job/cato-networks-national-partners-channel-se-d50f7227-6c8a-4be3-90aa-92a472252115?utm_source=github&utm_medium=list&utm_campaign=dallas) |
@@ -84,6 +81,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=dallas) | Office Coordinator | US \| Texas \| Dallas | Dec 3 | [Apply](https://jobs.ashbyhq.com/opengov/9a06169e-da64-4d04-8ba4-b76c27716b32) · [Find the hiring manager](https://warmada.com/job/opengov-office-coordinator-30cf58ac-4d0b-4452-ad44-5b393d75ad76?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=dallas) | Community Relations Manager-Cortland on McKinney | Dallas, TX | Dec 3 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4529081009) · [Find the hiring manager](https://warmada.com/job/cortland-community-relations-manager-cortland-on-mckinney-6a5f2d73-02c5-46d8-abae-974edabe29a3?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | Nextdoor | Director, SMB Revenue | Dallas, TX | Dec 3 | [Apply](https://about.nextdoor.com/careers-list/?gh_jid=8407671) · [Find the hiring manager](https://warmada.com/job/nextdoor-director-smb-revenue-5e1a7cac-c03e-4da7-b985-aa417353d43c?utm_source=github&utm_medium=list&utm_campaign=dallas) |
+| [Capital One](https://warmada.com/companies/capital-one?utm_source=github&utm_medium=list&utm_campaign=dallas) | Full Time Branch Ambassador - Forest &amp; Josey | Dallas, TX | Dec 3 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Dallas-TX/Full-Time-Branch-Ambassador---Forest---Josey_R1001469-1) · [Find the hiring manager](https://warmada.com/job/capital-one-full-time-branch-ambassador-forest-and-josey-f7f00350-639d-4d42-94ac-c0ee4bf9182c?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Centrum Health](https://warmada.com/companies/centrum-health?utm_source=github&utm_medium=list&utm_campaign=dallas) | Nurse Practitioner-George Bush Clinic (Value Based Care) | Dallas, Texas, United States | Dec 2 | [Apply](https://job-boards.greenhouse.io/centrumhealth/jobs/6277465004) · [Find the hiring manager](https://warmada.com/job/centrum-health-nurse-practitioner-george-bush-clinic-value-based-care-044c30b0-b58f-42cc-a3b7-bd8a3a325ae2?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=dallas) | Senior Manager, Client Service (Dallas - Fort Worth) | Dallas - Park Cities | Dec 2 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5491518008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-senior-manager-client-service-dallas-fort-worth-69c824c5-cc2c-4645-a5c4-049b6fe38c7f?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | Pariveda | Director of IT | Dallas | Dec 2 | [Apply](https://jobs.ashbyhq.com/pariveda/c25b0b0d-1b0e-4045-a760-6ee7c199ffed) · [Find the hiring manager](https://warmada.com/job/pariveda-director-of-it-09881552-94be-4dc0-875f-5336b641a6a4?utm_source=github&utm_medium=list&utm_campaign=dallas) |
@@ -107,7 +105,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=dallas) | Planning Leader, Cultural + Performing Arts | Austin, Texas, United States; Dallas, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; New York, New York, United States; Orlando, Florida, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5494757008) · [Find the hiring manager](https://warmada.com/job/dlr-group-planning-leader-cultural-performing-arts-01fc41ee-3bf3-4b3d-84f4-07db160f9718?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=dallas) | Carpenter | Dallas, TX | Nov 25 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8417547) · [Find the hiring manager](https://warmada.com/job/equipmentshare-carpenter-13e3ff71-2f26-462e-a574-967c843a70cb?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=dallas) | Parts Assistant | Dallas, TX | Nov 25 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8415335) · [Find the hiring manager](https://warmada.com/job/equipmentshare-parts-assistant-0b3de373-e147-4716-9448-e8914f044642?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-| [EOS](https://warmada.com/companies/eos?utm_source=github&utm_medium=list&utm_campaign=dallas) | Network Services Automation Architect | Dallas, Texas, United States; New Jersey ; New York, New York, United States | Nov 24 | [Apply](https://eosits.com/company/careers/?gh_jid=8960617002) · [Find the hiring manager](https://warmada.com/job/eos-network-services-automation-architect-de2db2cc-cd59-470f-8014-3e446b46b4d9?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-| [EquipmentShare](https://warmada.com/companies/equipmentshare?utm_source=github&utm_medium=list&utm_campaign=dallas) | Traveling Foreman | Dallas, TX | Nov 24 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8412172) · [Find the hiring manager](https://warmada.com/job/equipmentshare-traveling-foreman-d338fe41-a070-49a3-881a-fb3b00b9527c?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-| [EOS](https://warmada.com/companies/eos?utm_source=github&utm_medium=list&utm_campaign=dallas) | Travel Fiber Optical Repair Technician | Atlanta, Georgia, United States; Austin, Texas, United States; Charlotte, North Carolina, United States; Columbus, Ohio, United States; Dallas, Texas, United States; Houston, Texas, United States; Los Angeles, California, United States; New York, New York, United States; Omaha, Nebraska, United States; Raleigh, North Carolina, United States; Remote - USA | Nov 24 | [Apply](https://eosits.com/company/careers/?gh_jid=8960055002) · [Find the hiring manager](https://warmada.com/job/eos-travel-fiber-optical-repair-technician-aea1af0a-fbb5-4040-96e9-357b01b9feed?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-| Saltbox | Seasonal Warehouse Lead | Dallas, Texas, United States | Nov 24 | [Apply](https://job-boards.greenhouse.io/saltbox/jobs/6270069004) · [Find the hiring manager](https://warmada.com/job/saltbox-seasonal-warehouse-lead-ee2ce7df-426d-4df7-92c2-ddc6d6684a74?utm_source=github&utm_medium=list&utm_campaign=dallas) |
