@@ -1,10 +1,10 @@
 # Dallas Jobs
 
-Open roles in Dallas: 161 roles at 67 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-12-26.
+Open roles in Dallas: 160 roles at 67 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=dallas).** Last updated 2026-12-27.
 
-All 161 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
+All 160 are listed below. Browse the newest on [warmada.com/jobs/dallas](https://warmada.com/jobs/dallas?utm_source=github&utm_medium=list&utm_campaign=dallas).
 
-**By role:** Software Engineering (14) · Hardware Engineering (3) · Design (1) · Marketing (1) · Sales (30) · Customer Success (4) · Operations (18) · Finance (11) · HR & Recruiting (2) · Legal & Compliance (9) · Banking & Investment (8) · Consulting (2) · Healthcare (3) · Other (55)
+**By role:** Software Engineering (14) · Hardware Engineering (3) · Design (1) · Marketing (1) · Sales (30) · Customer Success (4) · Operations (17) · Finance (11) · HR & Recruiting (2) · Legal & Compliance (9) · Banking & Investment (8) · Consulting (2) · Healthcare (3) · Other (55)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names Dallas. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -93,7 +93,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=dallas) | Customer Success Manager III - Dallas, TX | US \| Texas \| Dallas | Dec 17 | [Apply](https://jobs.ashbyhq.com/opengov/f5a71676-6c2c-4c70-b24e-46524ff908ce) · [Find the hiring manager](https://warmada.com/job/opengov-customer-success-manager-iii-dallas-tx-3891a9a8-0679-46dd-8b64-ea5343631825?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [DoorDash](https://warmada.com/companies/doordash?utm_source=github&utm_medium=list&utm_campaign=dallas) | Senior Customer Success Manager | San Francisco, CA; Dallas, TX; Houston, TX; Austin, TX | Dec 15 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8487052) · [Find the hiring manager](https://warmada.com/job/doordash-senior-customer-success-manager-1e3e964f-702c-486b-adb0-4e0bc15c1ab6?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
-## Operations (18)
+## Operations (17)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -114,7 +114,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Hippo](https://warmada.com/companies/hippo?utm_source=github&utm_medium=list&utm_campaign=dallas) | Associate Program Manager | Dallas, Texas, United States | Dec 15 | [Apply](https://boards.greenhouse.io/hippo70/jobs/8987296002?gh_jid=8987296002) · [Find the hiring manager](https://warmada.com/job/hippo-associate-program-manager-5d3cae71-b47c-4bd7-acd7-118998c352c6?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | Bestow | Business Operations and AI Intern | Dallas, TX | Dec 15 | [Apply](https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d) · [Find the hiring manager](https://warmada.com/job/bestow-business-operations-and-ai-intern-fb8f5a58-bcef-4ea9-86fa-ffce6965f7b2?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 | [Shield AI](https://warmada.com/companies/shield-ai?utm_source=github&utm_medium=list&utm_campaign=dallas) | V-BAT Sustainment Project Manager | Dallas, TX, US | Dec 14 | [Apply](https://jobs.ashbyhq.com/shield/b2ef3e1a-f275-4be9-b457-abea1bd69056) · [Find the hiring manager](https://warmada.com/job/shield-ai-v-bat-sustainment-project-manager-5993d953-3b98-485c-995e-ea5ce5acce16?utm_source=github&utm_medium=list&utm_campaign=dallas) |
-| [Qualtrics](https://warmada.com/companies/qualtrics?utm_source=github&utm_medium=list&utm_campaign=dallas) | Director, Global Financial Operations | Dallas, Texas, United States | Dec 12 | [Apply](https://www.qualtrics.com/careers/us/en/job/8480126?gh_jid=8480126) · [Find the hiring manager](https://warmada.com/job/qualtrics-director-global-financial-operations-4b6604d6-2d03-49c4-830b-a686b439baa2?utm_source=github&utm_medium=list&utm_campaign=dallas) |
 
 ## Finance (11)
 
